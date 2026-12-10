@@ -1,0 +1,29 @@
+---
+layout: default
+title: Publications
+permalink: /publications/
+---
+<h1 class="page-title">Publications</h1>
+<p class="page-intro">Peer-reviewed articles, book chapters and thesis. * denotes equal contribution.</p>
+
+{% assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
+<nav class="year-index">
+  {% for g in groups %}<a href="#y{{ g.name }}">{{ g.name }}</a>{% endfor %}
+</nav>
+
+{% for g in groups %}
+<section class="pub-year" id="y{{ g.name }}">
+  <h2>{{ g.name }}</h2>
+  <ol class="pubs">
+    {% for p in g.items %}
+    {% capture bold %}<strong>{{ site.highlight_author }}</strong>{% endcapture %}
+    <li>
+      <span class="authors">{{ p.authors | replace: site.highlight_author, bold }}</span>
+      <span class="title">{{ p.title }}</span>
+      <span class="venue"><em>{{ p.venue }}</em>{% if p.details %} {{ p.details }}{% endif %}</span>
+      {% if p.doi %}<a class="doi" href="https://doi.org/{{ p.doi }}">doi:{{ p.doi }}</a>{% elsif p.url %}<a class="doi" href="{{ p.url }}">Link</a>{% endif %}
+    </li>
+    {% endfor %}
+  </ol>
+</section>
+{% endfor %}

@@ -1,0 +1,18 @@
+title: Kevin Patrick Mulder
+description: Amphibian genomics, conservation genetics and wildlife disease. FWO senior postdoctoral researcher at Ghent University.
+email: kvpmulder@gmail.com
+affiliation: Wildlife Health Ghent, Faculty of Veterinary Sciences, Ghent University
+address:
+  - Salisburylaan 133
+  - 9820 Merelbeke
+  - Belgium
+# Your name as it appears in author lists; it is shown in bold on the Publications page.
+highlight_author: Mulder KP
+url: "https://www.kevinpmulder.com"
+baseurl: ""
+markdown: kramdown
+exclude: [README.md]
+permalink: /news/:year/:title/
+defaults:
+  - scope: { type: posts }
+    values: { layout: post }

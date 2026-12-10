@@ -1,0 +1,213 @@
+# One entry per publication. Newest first is tidy but not required:
+# the page groups by "year" automatically.
+# Fields: year, authors, title, venue (journal), details (volume/pages, optional),
+#         doi (without https://doi.org/, optional) or url (optional).
+# Copy an existing block to add a new paper.
+
+- year: 2026
+  authors: "Mulder KP, Lourenço A, Gomez-Mestre I, Carneiro M, Buckley D, Martínez-Solano I, Fleischer RC, Bell RC, Velo-Antón G."
+  title: "Comparative transcriptomic analyses identify candidate genes for convergent reproductive shifts in a bimodal viviparous amphibian."
+  venue: "Molecular Ecology"
+  details: "2026;35(17)."
+  doi: "10.1111/mec.70499"
+
+- year: 2026
+  authors: "Fieschi-Méric L*, Mulder KP*, Fernández Meléndez E, Van Praet S, De Bruyckere S, Fahrbach M, Pasmans F, Martel A."
+  title: "Differential immune responses correlate with chytridiomycosis severity in Italian crested newts."
+  venue: "Molecular Ecology"
+  details: "2026;35(13)."
+  doi: "10.1111/mec.70438"
+
+- year: 2026
+  authors: "Plewnia A, Pasmans F, Hildwein T, Mulder KP, Henn J, Crawford AJ, Rueda Solano LA, Fuhrmann N, Lühmann A, Erens J, Flechas SV, Catenazzi A, et al., Martel A, Lötters S."
+  title: "The chytrid fungus threatens the last epidemiologically naive Neotropical montane amphibian biodiversity hotspot."
+  venue: "Current Biology"
+  details: "2026."
+  doi: "10.1016/j.cub.2026.09.048"
+
+- year: 2026
+  authors: "Tomé B, Harris DJ, Jorge F, de Sousa A, Archer J, Muñoz-Mérida A, Rato C, Perera A, Mulder KP."
+  title: "Complete mitochondrial genomes of four pharyngodonid nematodes reveal extensive gene order rearrangement."
+  venue: "Journal of Helminthology"
+  details: "2026;100."
+  doi: "10.1017/S0022149X2610128X"
+
+- year: 2026
+  authors: "Pisso-Florez GA, Cardona-Giraldo A, Ramírez-Chaves HE, Liévano-Bonilla AF, Mazepa GO, Mulder KP."
+  title: "A new species of Niceforonia (Anura: Craugastoridae) from the Colombian Massif, southwestern Colombia."
+  venue: "Zootaxa"
+  details: "2026;5881(3):301–326."
+  doi: "10.11646/zootaxa.5881.3.1"
+
+- year: 2026
+  authors: "Di Nicola MR, Colla L, Mulder KP, Storniolo F, Verbrugghe E, Esposito G, Grasso DA, Pasmans F, Martel A."
+  title: "Ophidiomycosis prevalence and disease ecology in a Natrix tessellata (Laurenti, 1768) population from northern Italy."
+  venue: "Journal of Experimental Zoology Part A: Ecological and Integrative Physiology"
+  details: "2026;345(3):292–305."
+  doi: "10.1002/jez.70061"
+
+- year: 2025
+  authors: "Torres-Sánchez M, Goutte S, Liedtke HC, Allain SJR, Ahammed MS, Calatayud N, Comeault A, Elmer K, Eterovick PC, Gilbert E, Guayasamin JM, Hernández-Poveda M, Kotharambath R, Lechuga Paredes P, Mahapatra C, Mulder KP, et al., Wollenberg Valero KC, et al."
+  title: "Comparative biology needs de novo transcriptome assemblies: drawing attention towards amphibians."
+  venue: "Amphibia-Reptilia"
+  details: "2025;46(3):283–301."
+  doi: "10.1163/15685381-BJA10232"
+
+- year: 2025
+  authors: "Di Nicola MR, Mulder KP, Verbrugghe E, Storniolo F, Terriere N, Colla L, Sacchi R, Vanzo G, Zanfei G, Marini D, Pasmans F, Martel A."
+  title: "Nationwide screening unveils endemic Ophidiomyces ophidiicola presence in Northern Italy, mainly affecting dice snakes: evidence from contemporary and historical snake samples."
+  venue: "Journal of Fungi"
+  details: "2025;11(2):118."
+  doi: "10.3390/jof11020118"
+
+- year: 2024
+  authors: "Mulder KP, Savage AE, Gratwicke B, Longcore JE, Bronikowski E, Evans M, Longo AV, Kurata NP, Walsh T, Pasmans F, et al."
+  title: "Sequence capture identifies fastidious chytrid fungi directly from host tissue."
+  venue: "Fungal Genetics and Biology"
+  details: "2024;170:103858."
+
+- year: 2024
+  authors: "Kosch TA, Torres-Sánchez M, Liedtke HC, Summers K, Yun MH, Crawford AJ, Maddock ST, Ahammed MS, Araujo VLN, Mulder KP, et al., Bertola LV, et al."
+  title: "The Amphibian Genomics Consortium: advancing genomic and genetic resources for amphibian research and conservation."
+  venue: "BMC Genomics"
+  details: "2024;25(1):1025."
+
+- year: 2024
+  authors: "Mulder KP, Pasmans F, Nieuwerburgh F, Terriere N, Kelly M, Bregman S, Verbrugghe E, Martel A."
+  title: "High prevalence of a novel circovirus in the European hedgehog (Erinaceus europaeus), a common species in decline."
+  venue: "Transboundary and Emerging Diseases"
+  details: "2024;2024(1):4670252."
+
+- year: 2024
+  authors: "Myers EA, Alequín L, Browne A, Mulder KP, Rivera D, Esposito LA, Bell RC, Hedges SB."
+  title: "Population divergence in co-distributed Caribbean landfrogs (Eleutherodactylidae: Eleutherodactylus) along the Soufrière volcanic slope of Guadeloupe Island, Lesser Antilles."
+  venue: "Zoological Journal of the Linnean Society"
+  details: "2024;202(4):zlae128."
+
+- year: 2023
+  authors: "Pisso-Florez GA, Liévano-Bonilla AF, Mazepa G, Mulder KP, Ramírez-Chaves HE."
+  title: "Distribution update, advertisement call, and phylogenetic position of the Malvasa rocket frog, Hyloxalus pinguis (Anura: Dendrobatidae)."
+  venue: "South American Journal of Herpetology"
+  details: "2023;28:78–88."
+
+- year: 2023
+  authors: "Lötters S, Plewnia A, Catenazzi A, Neam K, Acosta-Galvis AR, Alarcon Vela Y, Allen JP, Alfaro Segundo JO, de Lourdes Almendáriz Cabezas A, Mulder KP, Alvarado Barboza G, et al."
+  title: "Ongoing harlequin toad declines suggest the amphibian extinction crisis is still an emergency."
+  venue: "Communications Earth & Environment"
+  details: "2023;4(1):412."
+
+- year: 2022
+  authors: "Mulder KP*, Grant EHC*, Brand AB, Chambers DB, Wynn AH, Capshaw G, Niemiller ML, Phillips JG, Jacobs JF, Kuchta SR, et al."
+  title: "Speciation with gene flow in a narrow endemic West Virginia cave salamander (Gyrinophilus subterraneus)."
+  venue: "Conservation Genetics"
+  details: "2022;23(4):727–744."
+
+- year: 2022
+  authors: "Mulder KP, Alarcón-Ríos L, Nicieza AG, Fleischer RC, Bell RC, Velo-Antón G."
+  title: "Independent evolutionary transitions to pueriparity across multiple timescales in the viviparous genus Salamandra."
+  venue: "Molecular Phylogenetics and Evolution"
+  details: "2021;107347."
+  doi: "10.1016/j.ympev.2021.107347"
+
+- year: 2021
+  authors: "O'Connell KA, Prates I, Scheinberg LA, Mulder KP, Bell RC."
+  title: "Speciation and secondary contact in a fossorial island endemic, the São Tomé caecilian."
+  venue: "Molecular Ecology"
+  details: "2021;30(12):2859–2871."
+  doi: "10.1111/mec.15928"
+
+- year: 2021
+  authors: "O'Connell KA, Mulder KP, Wynn A, de Queiroz K, Bell RC."
+  title: "Genomic library preparation and hybridization capture of formalin-fixed tissues and allozyme supernatant for population genomics and considerations for combining capture- and RADseq-based SNP datasets."
+  venue: "Molecular Ecology Resources"
+  details: "2021."
+  doi: "10.1111/1755-0998.13481"
+
+- year: 2020
+  authors: "Mulder KP."
+  title: "Identifying local adaptation in large amphibian genomes."
+  venue: "PhD thesis, Universidade do Porto (Portugal)"
+  details: "2020."
+
+- year: 2019
+  authors: "Wegener JE, Mulder KP, Pringle RM, Losos JB, Kolbe JJ."
+  title: "Head size of male and female lizards increases with population density across island populations in the Bahamas."
+  venue: "Breviora"
+  details: "2019;566(1):1–9."
+  doi: "10.3099/0006-9698-566.1.1"
+
+- year: 2019
+  authors: "Dufresnes C, Mazepa G, Jablonski D, Oliveira RC, Wenseleers T, Shabanov DA, Auer M, Ernst R, Koch C, Ramírez-Chaves HE, Mulder KP, et al., Litvinchuk S."
+  title: "Fifteen shades of green: the evolution of Bufotes toads revisited."
+  venue: "Molecular Phylogenetics and Evolution"
+  details: "2019;141:106615."
+  doi: "10.1016/j.ympev.2019.106615"
+
+- year: 2019
+  authors: "Mulder KP, Cortes-Rodriguez N, Grant EHC, Brand AB, Fleischer RC."
+  title: "North-facing slopes and elevation shape asymmetric genetic structure in the range-restricted salamander Plethodon shenandoah."
+  venue: "Ecology and Evolution"
+  details: "2019;9:5094–5105."
+  doi: "10.1002/ece3.5064"
+
+- year: 2019
+  authors: "O'Connell KA, Mulder KP, Maldonado J, Currie K, Ferraro D."
+  title: "Sampling related individuals within ponds biases estimates of population structure in a pond-breeding amphibian."
+  venue: "Ecology and Evolution"
+  details: "2019."
+  doi: "10.1002/ece3.4994"
+
+- year: 2019
+  authors: "Savage AE, Muletz CR, Fleischer RC, Grant EHC, Mulder KP."
+  title: "Functional variation at an expressed MHC class II locus predicts Ranavirus infection intensity in larval anuran populations."
+  venue: "Immunogenetics"
+  details: "2019."
+  doi: "10.1007/s00251-019-01104-1"
+
+- year: 2018
+  authors: "Chambert T, Grant EHC, Miller DAW, Nichols JD, Mulder KP, Brand AB."
+  title: "Two-species occupancy modeling accounting for species misidentification and nondetection."
+  venue: "Methods in Ecology and Evolution"
+  details: "2018."
+  doi: "10.1111/2041-210X.12985"
+
+- year: 2018
+  authors: "Savage AE, Mulder KP, Torres T, Wells S."
+  title: "Lost but not forgotten: MHC genotypes predict overwinter survival despite depauperate MHC diversity in a declining frog."
+  venue: "Conservation Genetics"
+  details: "2017:1–14."
+  doi: "10.1007/s10592-017-1001-3"
+
+- year: 2017
+  authors: "Mulder KP, Walde AD, Boarman WI, Woodman AP, Latch EK, Fleischer RC."
+  title: "No paternal genetic integration in desert tortoises (Gopherus agassizii) following translocation into an existing population."
+  venue: "Biological Conservation"
+  details: "2017;210:318–324."
+  doi: "10.1016/j.biocon.2017.04.030"
+
+- year: 2017
+  authors: "Mulder KP, Cortazar-Chinarro M, Harris DJ, Crottini A, Grant EHC, Fleischer RC, Savage AE."
+  title: "Evolutionary dynamics of an expressed MHC class II locus in the Ranidae (Anura) uncovered by genome walking and high-throughput amplicon sequencing."
+  venue: "Developmental & Comparative Immunology"
+  details: "2017;76:177–188."
+  doi: "10.1016/j.dci.2017.05.022"
+
+- year: 2016
+  authors: "Mulder KP, Lourenço A, Carneiro M, Velo-Antón G."
+  title: "The complete mitochondrial genome of Salamandra salamandra (Amphibia: Urodela: Salamandridae)."
+  venue: "Mitochondrial DNA Part B"
+  details: "2016;1(1):880–882."
+  doi: "10.1080/23802359.2016.1253042"
+
+- year: 2016
+  authors: "Meyer-Lucht Y, Mulder KP, James MC, McMahon BJ, Buckley K, Piertney SB, Höglund J."
+  title: "Adaptive and neutral genetic differentiation among Scottish and endangered Irish red grouse (Lagopus lagopus scotica)."
+  venue: "Conservation Genetics"
+  details: "2016;17(3)."
+  doi: "10.1007/s10592-016-0810-0"
+
+- year: 2012
+  authors: "Ramírez-Chaves HE, Mulder KP, Marín D, Pérez W."
+  title: "Has Colombian weasel Mustela felipei been overlooked in collections?"
+  venue: "Small Carnivore Conservation"
+  details: "2012;47:30–34."

@@ -1,0 +1,14 @@
+---
+layout: default
+title: Photos
+permalink: /photos/
+---
+<h1 class="page-title">Fieldwork photos</h1>
+<section class="gallery">
+  {% for p in site.data.photos %}
+  <figure>
+    {% if p.image != "" %}<a href="{{ p.image | relative_url }}"><img src="{{ p.image | relative_url }}" alt="{{ p.species }}" loading="lazy"></a>{% else %}<div class="placeholder"><span>Photo</span></div>{% endif %}
+    <figcaption><em>{{ p.species }}</em> · {{ p.place }}<br><small>© {{ p.credit }}</small></figcaption>
+  </figure>
+  {% endfor %}
+</section>

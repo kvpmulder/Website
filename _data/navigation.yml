@@ -1,0 +1,8 @@
+# Menu items. Set ready: true to show a page as "coming soon".
+- { title: Home, url: /, ready: true }
+- { title: News, url: /news/, ready: true }
+- { title: Publications, url: /publications/, ready: true }
+- { title: CV, url: /cv/, ready: true }
+- { title: Code, url: /code/, ready: true }
+- { title: Photos, url: /photos/, ready: true }
+- { title: Links, url: /links/, ready: true }

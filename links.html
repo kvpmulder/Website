@@ -1,0 +1,11 @@
+---
+layout: default
+title: Links
+permalink: /links/
+---
+<h1 class="page-title">Links</h1>
+<div class="link-grid">
+  {% for l in site.data.links %}
+  <a class="link-card" href="{{ l.url }}"><strong>{{ l.title }} ↗</strong><span>{{ l.text }}</span></a>
+  {% endfor %}
+</div>
