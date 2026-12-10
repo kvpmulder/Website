@@ -143,3 +143,12 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 .wrap.wide { max-width: 1280px; }
 .news-list .news-item p, .news-list .news-item { font-size: .92rem; line-height: 1.6; }
 .news-list .news-item h3 { font-size: 1.15rem; }
+.news-img-empty { background: repeating-linear-gradient(45deg, #f3f6f4 0 12px, #edf2ef 12px 24px); }
+.theme-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 20px; }
+.theme-card { padding: 28px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+.theme-card h2 { margin: 0 0 8px; font-size: 1.35rem; color: var(--accent); }
+.soon-text { margin: 0; color: var(--muted); font-style: italic; }
+.profile-links { display: flex; gap: 18px; margin-top: 14px; font-size: .95rem; }
+.profile-links a { text-decoration: none; font-weight: 500; }
+.contact-card .collab { color: var(--ink); font-weight: 500; margin-bottom: 6px; }
+@media (max-width: 760px) { .theme-grid { grid-template-columns: minmax(0,1fr); } }

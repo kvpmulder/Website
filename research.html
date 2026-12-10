@@ -1,0 +1,20 @@
+---
+layout: default
+title: Research
+permalink: /research/
+# Research themes. Replace "text" with a description and set "image" when ready.
+themes:
+  - { title: "Adaptation genomics", text: "" }
+  - { title: "Chytrid phylogenomics", text: "" }
+  - { title: "Chytrid host-resistance", text: "" }
+  - { title: "Phylogenomics of amphibians and reptiles", text: "" }
+---
+<h1 class="page-title">Research</h1>
+<div class="theme-grid">
+  {% for t in page.themes %}
+  <article class="theme-card">
+    <h2>{{ t.title }}</h2>
+    {% if t.text != "" %}<p>{{ t.text }}</p>{% else %}<p class="soon-text">Coming soon</p>{% endif %}
+  </article>
+  {% endfor %}
+</div>

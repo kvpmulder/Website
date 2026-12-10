@@ -21,6 +21,10 @@ photos:
       <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
       <a class="btn btn-ghost" href="mailto:{{ site.email }}">Get in touch</a>
     </p>
+    <p class="profile-links">
+      <a href="https://scholar.google.com/citations?user=3JbGKMQAAAAJ&hl=en">Google Scholar ↗</a>
+      <a href="https://www.researchgate.net/profile/Kevin_Mulder">ResearchGate ↗</a>
+    </p>
   </div>
   {% if page.portrait and page.portrait != "" %}<img class="portrait" src="{{ page.portrait | relative_url }}" alt="Kevin Mulder">{% else %}<div class="portrait placeholder" aria-label="Portrait placeholder"><span>Portrait</span></div>{% endif %}
 </section>
@@ -39,6 +43,7 @@ photos:
 <section class="contact-card">
   <div>
     <h2>Contact</h2>
+    <p class="collab">Open to collaborations. Feel free to get in touch!</p>
     <p>{{ site.affiliation }}<br>{{ site.address | join: "<br>" }}</p>
   </div>
   <a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a>

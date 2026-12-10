@@ -1,5 +1,5 @@
-<article class="news-item{% if post.image %} has-image{% endif %}">
-  {% if post.image %}<img class="news-img" src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
+<article class="news-item{% if post.image or post.image_pending %} has-image{% endif %}">
+  {% if post.image %}<img class="news-img" src="{{ post.image | relative_url }}" alt="" loading="lazy">{% elsif post.image_pending %}<div class="news-img news-img-empty" aria-hidden="true"></div>{% endif %}
   <div class="news-body">
   <p class="news-date">{{ post.date | date: "%B %Y" }}</p>
   <h3>{% if post.link %}<a href="{{ post.link }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h3>
