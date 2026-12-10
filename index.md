@@ -3,10 +3,11 @@ layout: default
 title: Home
 # Your portrait photo (in assets/img/)
 portrait: "/assets/img/portrait.png"
-# Banner photos at the top of the home page (they fade from one to the next). Put your images in assets/img/ and set "image"
+# Banner photos at the bottom of the home page, one at a time.
+# Add fit: "contain" to a photo to show it whole instead of filling the strip. Put your images in assets/img/ and set "image"
 # (e.g. image: /assets/img/salamandra.jpg). Without an image a placeholder is shown.
 photos:
-  - { image: "/assets/img/banner-1-salamandra-spain-2014.jpg", species: "Salamandra salamandra fastuosa", place: "Spain 2014", credit: "Guillermo Velo-Antón" }
+  - { image: "/assets/img/banner-1-salamandra-spain-2014.jpg", species: "Salamandra salamandra fastuosa", place: "Spain 2014", credit: "Guillermo Velo-Antón", fit: "contain" }
   - { image: "/assets/img/banner-2-anolis-cuba-2012.jpg", species: "Anolis porcatus", place: "Cuba 2012", credit: "Kevin Mulder" }
   - { image: "/assets/img/banner-3-pristimantis-colombia-2017.jpg", species: "Pristimantis buckleyi", place: "Colombia 2017", credit: "Kevin Mulder" }
 ---
@@ -35,11 +36,19 @@ photos:
   <div class="latest-grid">{% for post in site.posts limit:3 %}{% include news-item.html short=true %}{% endfor %}</div>
 </section>
 
+<section class="contact-card">
+  <div>
+    <h2>Contact</h2>
+    <p>{{ site.affiliation }}<br>{{ site.address | join: "<br>" }}</p>
+  </div>
+  <a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a>
+</section>
+
 <section class="banner" aria-label="Fieldwork photos">
   <div class="banner-track">
   {% for p in page.photos %}
     <figure>
-      <img src="{{ p.image | relative_url }}" alt="{{ p.species }}">
+      <img src="{{ p.image | relative_url }}" alt="{{ p.species }}"{% if p.fit %} style="object-fit: {{ p.fit }}"{% endif %}>
       <figcaption><em>{{ p.species }}</em> · {{ p.place }} · © {{ p.credit }}</figcaption>
     </figure>
   {% endfor %}
@@ -57,11 +66,3 @@ photos:
   }, 10000);
 })();
 </script>
-
-<section class="contact-card">
-  <div>
-    <h2>Contact</h2>
-    <p>{{ site.affiliation }}<br>{{ site.address | join: "<br>" }}</p>
-  </div>
-  <a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a>
-</section>

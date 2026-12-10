@@ -123,7 +123,7 @@ img.portrait { width: 100%; object-fit: cover; display: block; }
 img { max-width: 100%; height: auto; }
 
 /* Home banner: one photo at a time, slides to the next every 10 seconds */
-.banner { position: relative; overflow: hidden; border-radius: var(--radius); margin-bottom: 48px; background: #1d2421; }
+.banner { position: relative; overflow: hidden; border-radius: var(--radius); margin: 48px 0 0; background: #1d2421; }
 .banner-track { display: flex; transition: transform .9s ease; }
 .banner figure { flex: 0 0 100%; margin: 0; position: relative; aspect-ratio: 4.8 / 1; min-height: 160px; }
 .banner img { width: 100%; height: 100%; max-width: none; object-fit: cover; display: block; }
@@ -140,3 +140,6 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 .gallery img { height: auto; }
 @media (max-width: 760px) { .news-item.has-image { grid-template-columns: minmax(0,1fr); } .news-img { max-width: 280px; } }
 .page-note { color: var(--muted); font-size: .92rem; margin-top: 32px; padding-top: 16px; border-top: 1px solid var(--line); }
+.wrap.wide { max-width: 1280px; }
+.news-list .news-item p, .news-list .news-item { font-size: .92rem; line-height: 1.6; }
+.news-list .news-item h3 { font-size: 1.15rem; }
