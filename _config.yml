@@ -9,7 +9,7 @@ address:
 # Your name as it appears in author lists; it is shown in bold on the Publications page.
 highlight_author: Mulder KP
 url: "https://www.kevinpmulder.com"
-baseurl: "/Website"   # GitHub preview address. Set back to "" when switching to www.kevinpmulder.com
+baseurl: ""
 markdown: kramdown
 exclude: [README.md, photos-to-add]
 permalink: /news/:year/:title/
