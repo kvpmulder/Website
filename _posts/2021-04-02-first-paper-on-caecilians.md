@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2021-04-first-paper-on-caecilians.png"
 title: "First paper on caecilians"
 link: "https://doi.org/10.1111/mec.15928"
 ---

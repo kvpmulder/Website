@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2023-11-paper-on-conservation-status-of-atelopus.png"
 title: "Paper on conservation status of Atelopus"
 link: "https://www.nature.com/articles/s43247-023-01069-w"
 ---

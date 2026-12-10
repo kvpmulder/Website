@@ -11,7 +11,7 @@ highlight_author: Mulder KP
 url: "https://www.kevinpmulder.com"
 baseurl: "/Website"   # GitHub preview address. Set back to "" when switching to www.kevinpmulder.com
 markdown: kramdown
-exclude: [README.md]
+exclude: [README.md, photos-to-add]
 permalink: /news/:year/:title/
 defaults:
   - scope: { type: posts }

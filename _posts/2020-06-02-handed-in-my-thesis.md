@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2020-06-handed-in-my-thesis.png"
 title: "Handed in my thesis!!"
 link: "https://repositorio-aberto.up.pt/bitstream/10216/130792/2/433235.pdf"
 ---

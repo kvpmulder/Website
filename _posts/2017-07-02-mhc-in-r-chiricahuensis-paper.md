@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2017-07-mhc-in-r-chiricahuensis-paper.png"
 title: "MHC in R. chiricahuensis paper"
 link: "https://doi.org/10.1007/s10592-017-1001-3"
 ---

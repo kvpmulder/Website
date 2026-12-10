@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2019-12-bufotes-paper-published.png"
 title: "Bufotes paper published"
 link: "https://doi.org/10.1016/j.ympev.2019.106615"
 ---

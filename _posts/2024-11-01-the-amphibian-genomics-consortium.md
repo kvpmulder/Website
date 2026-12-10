@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2024-11-the-amphibian-genomics-consortium.png"
 title: "The Amphibian Genomics Consortium"
 link: "https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-024-10899-7"
 ---

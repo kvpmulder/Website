@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2018-09-smithsonian-secretary-research-award.jpg"
 title: "Smithsonian Secretary Research Award"
 ---
 

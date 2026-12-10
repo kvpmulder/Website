@@ -8,7 +8,7 @@ permalink: /photos/
   {% for p in site.data.photos %}
   <figure>
     {% if p.image != "" %}<a href="{{ p.image | relative_url }}"><img src="{{ p.image | relative_url }}" alt="{{ p.species }}" loading="lazy"></a>{% else %}<div class="placeholder"><span>Photo</span></div>{% endif %}
-    <figcaption><em>{{ p.species }}</em> · {{ p.place }}<br><small>© {{ p.credit }}</small></figcaption>
+    {% if p.species %}<figcaption><em>{{ p.species }}</em>{% if p.place %} · {{ p.place }}{% endif %}{% if p.credit %}<br><small>© {{ p.credit }}</small>{% endif %}</figcaption>{% endif %}
   </figure>
   {% endfor %}
 </section>

@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2019-02-woodfrog-mhc-paper-is-out.png"
 title: "Woodfrog MHC paper is out"
 link: "https://doi.org/10.1007/s00251-019-01104-1"
 ---

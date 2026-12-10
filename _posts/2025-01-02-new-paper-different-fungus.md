@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2025-01-new-paper-different-fungus.png"
 title: "New paper, different fungus"
 link: "https://www.mdpi.com/2309-608X/11/2/118"
 ---

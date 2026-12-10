@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2017-06-mhc-diversity-in-ranid-frogs.png"
 title: "MHC diversity in ranid frogs"
 link: "https://doi.org/10.1016/j.dci.2017.05.022"
 ---

@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2018-02-robert-c-stebbins-award.png"
 title: "Robert C. Stebbins award"
 link: "https://doi.org/10.1016/j.biocon.2017.04.030"
 ---

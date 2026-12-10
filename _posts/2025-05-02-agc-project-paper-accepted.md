@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2025-05-agc-project-paper-accepted.png"
 title: "AGC project paper accepted!"
 link: "https://doi.org/10.1163/15685381-BJA10232"
 ---

@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2022-02-salamandra-phylogenetics.jpg"
 title: "Salamandra phylogenetics"
 link: "https://doi.org/10.1016/j.ympev.2021.107347"
 ---

@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2019-02-shenandoah-paper-accepted.png"
 title: "Shenandoah paper accepted"
 link: "https://doi.org/10.1002/ece3.5064"
 ---

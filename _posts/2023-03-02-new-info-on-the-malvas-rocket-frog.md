@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2023-03-new-info-on-the-malvas-rocket-frog.png"
 title: "New info on the Malvasá rocket frog"
 link: "https://doi.org/10.2994/SAJH-D-22-00002.1"
 ---

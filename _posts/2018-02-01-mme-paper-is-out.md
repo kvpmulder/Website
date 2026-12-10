@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2018-02-mme-paper-is-out.png"
 title: "MME paper is out"
 link: "https://doi.org/10.1111/2041-210X.12985"
 ---

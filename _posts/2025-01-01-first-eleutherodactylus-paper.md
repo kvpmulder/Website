@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2025-01-first-eleutherodactylus-paper.jpg"
 title: "First Eleutherodactylus paper!"
 link: "https://academic.oup.com/zoolinnean/article/202/4/zlae128/7930263"
 ---

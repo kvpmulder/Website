@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2020-11-defended-my-thesis.png"
 title: "Defended my thesis!!"
 ---
 

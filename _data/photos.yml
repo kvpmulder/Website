@@ -1,8 +1,10 @@
-# Fieldwork photos. Put images in assets/img/ and fill in "image".
-# Entries without an image show a placeholder.
-- { image: "", species: "Salamandra salamandra fastuosa", place: "Spain 2014", credit: "Guillermo Velo-Antón" }
-- { image: "", species: "Anolis porcatus", place: "Cuba 2012", credit: "Kevin Mulder" }
-- { image: "", species: "Pristimantis buckleyi", place: "Colombia 2017", credit: "Kevin Mulder" }
-- { image: "", species: "Species name", place: "Place year", credit: "Kevin Mulder" }
-- { image: "", species: "Species name", place: "Place year", credit: "Kevin Mulder" }
-- { image: "", species: "Species name", place: "Place year", credit: "Kevin Mulder" }
+# Fieldwork photos. Put images in assets/img/photos/ and add a line below.
+# species, place and credit are optional captions.
+- { image: "/assets/img/photos/photos-1.jpg" }
+- { image: "/assets/img/photos/photos-2.jpg" }
+- { image: "/assets/img/photos/photos-3.jpg" }
+- { image: "/assets/img/photos/photos-4.jpg" }
+- { image: "/assets/img/photos/photos-5.jpg" }
+- { image: "/assets/img/photos/photos-6.jpg" }
+- { image: "/assets/img/photos/photos-7.jpg" }
+- { image: "/assets/img/photos/photos-8.jpg" }

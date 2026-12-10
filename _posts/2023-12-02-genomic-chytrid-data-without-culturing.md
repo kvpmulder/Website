@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2023-12-genomic-chytrid-data-without-culturing.png"
 title: "Genomic chytrid data without culturing"
 link: "https://doi.org/10.1016/j.fgb.2023.103858"
 ---

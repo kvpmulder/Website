@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2024-11-ribbitr-grant-successfully-funded.png"
 title: "RIBBiTR grant successfully funded!"
 link: "https://ribbitr.com/"
 ---

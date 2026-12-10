@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2022-03-cave-genomics-in-west-virginia.png"
 title: "Cave genomics in West Virginia"
 link: "https://doi.org/10.1007/s10592-022-01445-7"
 ---

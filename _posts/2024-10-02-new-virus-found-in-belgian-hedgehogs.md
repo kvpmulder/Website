@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2024-10-new-virus-found-in-belgian-hedgehogs.png"
 title: "New virus found in Belgian hedgehogs"
 link: "https://onlinelibrary.wiley.com/doi/10.1155/2024/4670252"
 ---

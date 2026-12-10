@@ -1,13 +1,24 @@
 ---
 layout: default
 title: Home
-# Photo strip under the introduction. Put your images in assets/img/ and set "image"
+# Your portrait photo (in assets/img/)
+portrait: "/assets/img/portrait.png"
+# Banner photos at the top of the home page (they fade from one to the next). Put your images in assets/img/ and set "image"
 # (e.g. image: /assets/img/salamandra.jpg). Without an image a placeholder is shown.
 photos:
-  - { image: "", species: "Salamandra salamandra fastuosa", place: "Spain 2014", credit: "Guillermo Velo-Antón" }
-  - { image: "", species: "Anolis porcatus", place: "Cuba 2012", credit: "Kevin Mulder" }
-  - { image: "", species: "Pristimantis buckleyi", place: "Colombia 2017", credit: "Kevin Mulder" }
+  - { image: "/assets/img/banner-1-salamandra-spain-2014.jpg", species: "Salamandra salamandra fastuosa", place: "Spain 2014", credit: "Guillermo Velo-Antón" }
+  - { image: "/assets/img/banner-2-anolis-cuba-2012.jpg", species: "Anolis porcatus", place: "Cuba 2012", credit: "Kevin Mulder" }
+  - { image: "/assets/img/banner-3-pristimantis-colombia-2017.jpg", species: "Pristimantis buckleyi", place: "Colombia 2017", credit: "Kevin Mulder" }
 ---
+
+<section class="banner" aria-label="Fieldwork photos">
+  {% for p in page.photos %}
+  <figure style="animation-delay: {{ forloop.index0 | times: 6 }}s">
+    <img src="{{ p.image | relative_url }}" alt="{{ p.species }}">
+    <figcaption><em>{{ p.species }}</em> · {{ p.place }} · © {{ p.credit }}</figcaption>
+  </figure>
+  {% endfor %}
+</section>
 
 <section class="hero">
   <div class="hero-text">
@@ -19,22 +30,13 @@ photos:
       <a class="btn btn-ghost" href="mailto:{{ site.email }}">Get in touch</a>
     </p>
   </div>
-  <div class="portrait placeholder" aria-label="Portrait placeholder"><span>Portrait</span></div>
+  {% if page.portrait and page.portrait != "" %}<img class="portrait" src="{{ page.portrait | relative_url }}" alt="Kevin Mulder">{% else %}<div class="portrait placeholder" aria-label="Portrait placeholder"><span>Portrait</span></div>{% endif %}
 </section>
 
 <section class="prose">
   <h2>Welcome</h2>
   <p>Dear reader, welcome to my website! I am Dr Kevin Mulder, an FWO senior postdoctoral researcher at Ghent University, working on amphibian genomics. Please find more information on recent news and publications on the following pages.</p>
   <p>My research focuses on studying the many different levels of reptile and amphibian biodiversity using evolutionary theory and genetic tools. Past and current projects have focused on conservation genetics, the evolutionary history of species and understanding the genetic architecture of adaptive traits. I am also interested in developing and applying new genomic techniques and bioinformatic solutions, especially related to non-model species and large genomes.</p>
-</section>
-
-<section class="photo-strip">
-  {% for p in page.photos %}
-  <figure>
-    {% if p.image != "" %}<img src="{{ p.image | relative_url }}" alt="{{ p.species }}">{% else %}<div class="placeholder"><span>Photo</span></div>{% endif %}
-    <figcaption><em>{{ p.species }}</em> · {{ p.place }}<br><small>© {{ p.credit }}</small></figcaption>
-  </figure>
-  {% endfor %}
 </section>
 
 <section class="latest">

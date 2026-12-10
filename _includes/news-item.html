@@ -1,6 +1,9 @@
-<article class="news-item">
+<article class="news-item{% if post.image %} has-image{% endif %}">
+  {% if post.image %}<img class="news-img" src="{{ post.image | relative_url }}" alt="" loading="lazy">{% endif %}
+  <div class="news-body">
   <p class="news-date">{{ post.date | date: "%B %Y" }}</p>
   <h3>{% if post.link %}<a href="{{ post.link }}">{{ post.title }}</a>{% else %}{{ post.title }}{% endif %}</h3>
   {% if include.short %}<p>{{ post.content | strip_html | truncatewords: 40 }}</p>{% else %}{{ post.content }}{% endif %}
   {% if post.link %}<a class="more" href="{{ post.link }}">Read more →</a>{% endif %}
+  </div>
 </article>

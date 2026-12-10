@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2022-10-new-job-moving-to-ghent.jpg"
 title: "New job! Moving to Ghent"
 link: "https://www.wildlifehealthghent.com/"
 ---

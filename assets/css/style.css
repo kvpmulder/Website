@@ -119,3 +119,21 @@ main { padding: 48px 24px 72px; }
   .cv td:first-child { width: 110px; }
 }
 img.portrait { width: 100%; object-fit: cover; display: block; }
+
+/* Home banner (crossfading photos) */
+.banner { position: relative; aspect-ratio: 5 / 1; min-height: 150px; border-radius: var(--radius); overflow: hidden; margin: -16px 0 48px; background: #dfe7e2; }
+.banner figure { position: absolute; inset: 0; margin: 0; opacity: 0; animation: bannerfade 18s infinite; }
+.banner figure:first-child { opacity: 1; }
+.banner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.banner figcaption { position: absolute; left: 12px; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: rgba(0,0,0,.45); color: #fff; font-size: .78rem; }
+@keyframes bannerfade { 0% { opacity: 0 } 4% { opacity: 1 } 33% { opacity: 1 } 38% { opacity: 0 } 100% { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .banner figure { animation: none; } }
+.portrait { object-position: center top; }
+
+/* News images */
+.news-item.has-image { display: grid; grid-template-columns: 180px minmax(0,1fr); gap: 20px; align-items: start; }
+.news-img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 10px; border: 1px solid var(--line); background: #fff; }
+.latest-grid .news-item.has-image { display: block; }
+.latest-grid .news-img { margin-bottom: 12px; }
+.post-img { max-width: 100%; max-height: 520px; border-radius: var(--radius); margin: 8px 0 20px; display: block; }
+@media (max-width: 760px) { .news-item.has-image { grid-template-columns: minmax(0,1fr); } .news-img { max-width: 360px; } }

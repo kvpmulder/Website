@@ -1,4 +1,5 @@
 ---
+image: "/assets/img/news/2019-12-manuscript-on-anolis-sagrei-adaptation.png"
 title: "Manuscript on Anolis sagrei adaptation"
 link: "https://doi.org/10.3099/0006-9698-566.1.1"
 ---
