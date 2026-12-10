@@ -17,6 +17,13 @@ You can edit any of these straight on github.com (open the file, click the penci
 4. Go to **Settings → Pages**. Under "Build and deployment", choose **Deploy from a branch**, branch **main**, folder **/ (root)**, and **Save**.
 5. After a minute or two the site is live at `https://<your-username>.github.io/website/`. It may look unstyled there until step 6 is done; that is expected.
 
+## Preview address vs. your own domain
+While testing at https://kvpmulder.github.io/Website/, `_config.yml` has `baseurl: "/Website"`.
+Before switching to www.kevinpmulder.com:
+1. In `_config.yml`, set `baseurl: ""`.
+2. Create a file named `CNAME` (no extension) in this folder containing one line: `www.kevinpmulder.com`.
+3. Commit and push, then enter the domain under Settings → Pages.
+
 ## Point www.kevinpmulder.com at it
 6. Still in **Settings → Pages**, under **Custom domain**, type `www.kevinpmulder.com` and **Save**. (The `CNAME` file in this folder already contains it.)
 7. Log in where you bought the domain and open its **DNS settings**. Remove the records that point to IM Creator, then add:
