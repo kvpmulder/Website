@@ -7,7 +7,7 @@ permalink: /media/
 <p class="page-intro">News outlets and websites that have written about my research.</p>
 {% assign groups = site.data.media | group_by: "year" | sort: "name" | reverse %}
 {% for g in groups %}
-<section class="pub-year">
+<section class="pub-year media-year">
   <h2>{{ g.name }}</h2>
   <ul class="media-list">
     {% assign items = g.items | sort: "month" | reverse %}

@@ -160,3 +160,10 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 .media-topic { margin: 2px 0; }
 .media-meta { font-size: .85rem; color: var(--muted); }
 .lang { display: inline-block !important; margin-left: 6px; padding: 0 7px; border: 1px solid var(--line); border-radius: 999px; font-size: .75rem; letter-spacing: .04em; }
+/* Media page: compact list */
+.media-year { margin-bottom: 18px; }
+.media-year h2 { font-size: 1.3rem; }
+.media-list li { padding: 7px 0; line-height: 1.45; }
+.media-list li:first-child { padding-top: 2px; }
+.media-list .media-topic { display: inline; margin: 0 0 0 6px; color: var(--ink); }
+.media-list .media-meta { display: inline; margin-left: 6px; }
