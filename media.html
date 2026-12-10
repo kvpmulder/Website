@@ -4,6 +4,20 @@ title: Media
 permalink: /media/
 ---
 <h1 class="page-title">Media</h1>
-<div class="theme-grid">
-  <article class="theme-card"><h2>Press, interviews and outreach</h2><p class="soon-text">Coming soon</p></article>
-</div>
+<p class="page-intro">News outlets and websites that have written about my research.</p>
+{% assign groups = site.data.media | group_by: "year" | sort: "name" | reverse %}
+{% for g in groups %}
+<section class="pub-year">
+  <h2>{{ g.name }}</h2>
+  <ul class="media-list">
+    {% assign items = g.items | sort: "month" | reverse %}
+    {% for m in items %}
+    <li>
+      <a class="media-outlet" href="{{ m.url }}">{{ m.outlet }} ↗</a>
+      <span class="media-topic">{{ m.topic }}</span>
+      <span class="media-meta">{% if m.month %}{{ "2000-" | append: m.month | append: "-01" | date: "%B" }} {% endif %}{{ m.year }}{% if m.lang %} <span class="lang">{{ m.lang }}</span>{% endif %}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+{% endfor %}

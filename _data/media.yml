@@ -1,0 +1,14 @@
+# Media coverage of my research. Newest first is tidy but not required:
+# the page groups by year automatically.
+# Fields: year, month (optional, 1-12), outlet, topic, lang (e.g. EN, PT, ES), url
+
+- { year: 2026, month: 11, outlet: "Colombia One", topic: "New frog species Niceforonia florezarum from Puracé National Park", lang: "EN", url: "https://colombiaone.com/2026/11/24/colombia-new-frog-species-purace-national-park/" }
+- { year: 2026, month: 11, outlet: "AmphibiaWeb", topic: "Pueriparity and gene expression in fire salamanders", lang: "EN", url: "https://amphibiaweb.org/resources/amphibian_news.html" }
+- { year: 2026, month: 10, outlet: "Hi-Tech Mail.ru", topic: "Chytrid threat to the frogs of the Sierra Nevada de Santa Marta", lang: "RU", url: "https://hi-tech.mail.ru/news/159277-smertelnyj-gribok-ugrozhaet-lyagushkam-v-gorah-kolumbii/" }
+- { year: 2026, month: 10, outlet: "Universidade de Vigo", topic: "Genetic keys to the unique adaptation of fire salamanders on the Atlantic Islands", lang: "GL", url: "https://www.uvigo.gal/universidade/comunicacion/duvi/uvigo-participa-identificacion-claves-xeneticas-dunha-adaptacion-evolutiva-unica-pintegas-illas" }
+- { year: 2021, month: 12, outlet: "La Voz de Galicia", topic: "The unusual salamanders of Ons Island", lang: "ES", url: "https://www.lavozdegalicia.es/noticia/pontevedra/2021/12/08/revista-americana-interesa-singulares-salamandras-ons/0003_202112P8C4991.htm" }
+- { year: 2021, month: 5, outlet: "Público", topic: "The evolutionary saga of the São Tomé caecilians", lang: "PT", url: "https://www.publico.pt/2021/05/10/ciencia/noticia/incrivel-saga-dois-anfibios-membros-sao-tome-1961462" }
+- { year: 2021, outlet: "LabRoots", topic: "The unique caecilians of São Tomé Island", lang: "EN", url: "https://www.labroots.com/trending/genetics/20421/unique-caecilians-s-o-tom-island" }
+- { year: 2019, month: 5, outlet: "The Molecular Ecologist", topic: "Go north, young salamander: landscape genetics of the Shenandoah salamander", lang: "EN", url: "https://www.molecularecologist.com/2019/05/24/go-north-young-salamander/" }
+- { year: 2017, month: 5, outlet: "Gizmodo", topic: "Why aren't these tortoises banging anymore?", lang: "EN", url: "https://gizmodo.com/why-arent-these-tortoises-banging-anymore-1795511083" }
+- { year: 2017, month: 5, outlet: "Smithsonian Magazine", topic: "Safer digs for desert tortoises put a damper on their love lives", lang: "EN", url: "https://www.smithsonianmag.com/smithsonian-institution/safer-digs-desert-tortoises-put-damper-their-love-lives-180963517/" }
