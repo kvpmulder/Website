@@ -172,3 +172,5 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 .hero-welcome { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
 .hero-welcome p { margin: 0 0 14px; }
 .hero-welcome p:last-child { margin-bottom: 0; }
+.research-intro { font-size: 1.1rem; max-width: 52em; color: var(--muted); margin: 0 0 32px; }
+.theme-card p { margin: 0; font-size: .95rem; }

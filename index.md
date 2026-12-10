@@ -14,9 +14,9 @@ photos:
 
 <section class="hero">
   <div class="hero-text">
-    <p class="eyebrow">Amphibian genomics · Wildlife Health Ghent</p>
+    <p class="eyebrow">Evolutionary genomics · Amphibians and reptiles</p>
     <h1>Dr Kevin Patrick Mulder</h1>
-    <p class="lead">FWO senior postdoctoral researcher at Ghent University, working on amphibian genomics.</p>
+    <p class="lead">Evolutionary biologist using genomics to study adaptation, disease and conservation in amphibians and reptiles.</p>
     <p class="hero-links">
       <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
       <a class="btn btn-ghost" href="mailto:{{ site.email }}">Get in touch</a>
@@ -26,8 +26,9 @@ photos:
       <a href="https://www.researchgate.net/profile/Kevin_Mulder">ResearchGate ↗</a>
     </p>
     <div class="hero-welcome">
-    <p>Dear reader, welcome to my website! I am Dr Kevin Mulder, an FWO senior postdoctoral researcher at Ghent University, working on amphibian genomics. Please find more information on recent news and publications on the following pages.</p>
-  <p>My research focuses on studying the many different levels of reptile and amphibian biodiversity using evolutionary theory and genetic tools. Past and current projects have focused on conservation genetics, the evolutionary history of species and understanding the genetic architecture of adaptive traits. I am also interested in developing and applying new genomic techniques and bioinformatic solutions, especially related to non-model species and large genomes.</p>
+    <p>I am an evolutionary biologist who uses genomics to understand how amphibians and reptiles respond to the pressures of the Anthropocene. My work covers both hosts and pathogens: from the genetic basis of resistance to chytrid fungi and the global spread of Bd and Bsal, to adaptation, conservation genomics and the evolutionary history of amphibians and reptiles. I also develop genomic methods for non-model species, large genomes and difficult samples, such as sequence capture of chytrid fungi directly from swabs and museum specimens.</p>
+    <p>I am currently an FWO senior postdoctoral fellow at Wildlife Health Ghent (Ghent University), and work with a broad network of collaborators across Europe, the Americas and Asia, as well as with conservation agencies and NGOs.</p>
+    <p><strong>Open to collaborations</strong> on chytrid fungi, amphibian adaptation and disease resistance, conservation genomics and genomic methods for difficult samples. Feel free to <a href="mailto:{{ site.email }}">get in touch</a>.</p>
   </div>
   </div>
   {% if page.portrait and page.portrait != "" %}<img class="portrait" src="{{ page.portrait | relative_url }}" alt="Kevin Mulder">{% else %}<div class="portrait placeholder" aria-label="Portrait placeholder"><span>Portrait</span></div>{% endif %}
@@ -41,7 +42,6 @@ photos:
 <section class="contact-card">
   <div>
     <h2>Contact</h2>
-    <p class="collab">Open to collaborations. Feel free to get in touch!</p>
     <p>{{ site.affiliation }}<br>{{ site.address | join: "<br>" }}</p>
   </div>
   <a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a>

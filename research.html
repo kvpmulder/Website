@@ -2,19 +2,37 @@
 layout: default
 title: Research
 permalink: /research/
-# Research themes. Replace "text" with a description and set "image" when ready.
+# Intro text at the top of the page (also used on the Home page).
+intro: >-
+  My research programme combines evolutionary biology, molecular ecology and genomics to understand how amphibians and reptiles respond to the pressures of the Anthropocene: emerging diseases, habitat loss and climate change. I study these questions from both the host and the pathogen side, and I develop genomic methods that work for non-model species, large genomes and less-than-ideal samples.
+# Research themes. Text supports *italics*. Leave text empty to show "Coming soon".
 themes:
-  - { title: "Adaptation genomics", text: "" }
-  - { title: "Chytrid phylogenomics", text: "" }
-  - { title: "Chytrid host-resistance", text: "" }
-  - { title: "Phylogenomics of amphibians and reptiles", text: "" }
+  - title: "Adaptation genomics"
+    text: >-
+      I study the genomic basis of adaptive traits in amphibians, using population genomics and transcriptomics to look at important traits like reproductive mode and immunity to infectious diseases. I look at how environmental variation, habitat loss and fragmentation shape adaptation, connectivity and functional genetic diversity. I also use genomic data to test whether conservation interventions such as translocations and reintroductions produce lasting, genetically integrated populations.
+  - title: "Conservation genomics"
+    text: >-
+      I use genomic data to inform the conservation and management of threatened amphibians and reptiles. This includes measuring genetic diversity, population structure and gene flow in range-restricted species, assessing species status for legal protection, and evaluating management actions such as translocations. Much of this work is done directly with management agencies and conservation organisations such as USGS and RAVON, for example providing the genomic data behind a Species Status Assessment for a rare cave salamander in West Virginia.
+  - title: "Chytrid phylogenomics"
+    text: >-
+      The chytrid fungi *Batrachochytrium dendrobatidis* (Bd) and *B. salamandrivorans* (Bsal) have caused devastating amphibian declines worldwide. I developed a sequence capture array that recovers genome-scale chytrid data directly from swabs, tissue and eDNA, without the need to culture the fungus. The array has become a tool for the wider community: several labs now apply it themselves, and others send their samples to me for processing. Together with this international network, I use it to genotype strains from wild populations and museum specimens and to reconstruct how chytrid lineages have diversified and spread.
+  - title: "Chytrid host-resistance"
+    text: >-
+      Why are some amphibian populations and species highly susceptible to chytrid while others survive? I combine functional genetics, population genomics and comparative transcriptomics to identify the genes and pathways behind variation in disease response, from MHC immune genes in frogs to whole-organism immune responses in Bsal-infected newts. The goal is to understand the molecular basis of resistance and tolerance, and to feed that knowledge into predictive models and conservation strategies.
+  - title: "Phylogenomics of amphibians and reptiles"
+    text: >-
+      I use genome-wide data to reconstruct the evolutionary history of amphibians and reptiles: delimiting species, describing new ones, and uncovering speciation with gene flow and secondary contact. Recent work includes caecilians on São Tomé, *Bufotes* toads, Caribbean *Eleutherodactylus* frogs, cave salamanders in West Virginia and new frog species from the Colombian Andes.
+  - title: "Methodological innovation"
+    text: >-
+      Many of the most valuable samples in biodiversity research are far from ideal. I develop and optimise lab and bioinformatic methods that make them usable: sequence capture for pathogens and host genes, DNA extraction and library preparation from formalin-fixed museum specimens and decades-old allozyme extracts, and genotyping from swabs, eggshells, feathers and environmental DNA. Alongside the lab work, I build bioinformatic pipelines for RNA-seq, sequence capture and selection analyses in non-model species with large genomes.
 ---
 <h1 class="page-title">Research</h1>
+<p class="research-intro">{{ page.intro }}</p>
 <div class="theme-grid">
   {% for t in page.themes %}
   <article class="theme-card">
     <h2>{{ t.title }}</h2>
-    {% if t.text != "" %}<p>{{ t.text }}</p>{% else %}<p class="soon-text">Coming soon</p>{% endif %}
+    {% if t.text != "" %}{{ t.text | markdownify }}{% else %}<p class="soon-text">Coming soon</p>{% endif %}
   </article>
   {% endfor %}
 </div>
