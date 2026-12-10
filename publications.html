@@ -4,7 +4,6 @@ title: Publications
 permalink: /publications/
 ---
 <h1 class="page-title">Publications</h1>
-<p class="page-intro">Peer-reviewed articles, book chapters and thesis. * denotes equal contribution.</p>
 
 {% assign groups = site.data.publications | group_by: "year" | sort: "name" | reverse %}
 <nav class="year-index">
@@ -27,3 +26,5 @@ permalink: /publications/
   </ol>
 </section>
 {% endfor %}
+
+<p class="page-note">Peer-reviewed articles, book chapters and thesis. * denotes equal contribution.</p>
