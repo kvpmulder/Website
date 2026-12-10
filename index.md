@@ -25,14 +25,12 @@ photos:
       <a href="https://scholar.google.com/citations?user=3JbGKMQAAAAJ&hl=en">Google Scholar ↗</a>
       <a href="https://www.researchgate.net/profile/Kevin_Mulder">ResearchGate ↗</a>
     </p>
+    <div class="hero-welcome">
+    <p>Dear reader, welcome to my website! I am Dr Kevin Mulder, an FWO senior postdoctoral researcher at Ghent University, working on amphibian genomics. Please find more information on recent news and publications on the following pages.</p>
+  <p>My research focuses on studying the many different levels of reptile and amphibian biodiversity using evolutionary theory and genetic tools. Past and current projects have focused on conservation genetics, the evolutionary history of species and understanding the genetic architecture of adaptive traits. I am also interested in developing and applying new genomic techniques and bioinformatic solutions, especially related to non-model species and large genomes.</p>
+  </div>
   </div>
   {% if page.portrait and page.portrait != "" %}<img class="portrait" src="{{ page.portrait | relative_url }}" alt="Kevin Mulder">{% else %}<div class="portrait placeholder" aria-label="Portrait placeholder"><span>Portrait</span></div>{% endif %}
-</section>
-
-<section class="prose">
-  <h2>Welcome</h2>
-  <p>Dear reader, welcome to my website! I am Dr Kevin Mulder, an FWO senior postdoctoral researcher at Ghent University, working on amphibian genomics. Please find more information on recent news and publications on the following pages.</p>
-  <p>My research focuses on studying the many different levels of reptile and amphibian biodiversity using evolutionary theory and genetic tools. Past and current projects have focused on conservation genetics, the evolutionary history of species and understanding the genetic architecture of adaptive traits. I am also interested in developing and applying new genomic techniques and bioinformatic solutions, especially related to non-model species and large genomes.</p>
 </section>
 
 <section class="latest">

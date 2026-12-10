@@ -167,3 +167,8 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 .media-list li:first-child { padding-top: 2px; }
 .media-list .media-topic { display: inline; margin: 0 0 0 6px; color: var(--ink); }
 .media-list .media-meta { display: inline; margin-left: 6px; }
+/* Home: welcome text sits beside the portrait */
+.hero { align-items: start; }
+.hero-welcome { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+.hero-welcome p { margin: 0 0 14px; }
+.hero-welcome p:last-child { margin-bottom: 0; }
