@@ -132,7 +132,7 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 
 /* News images: every image is shown whole inside the same square box */
 .news-item.has-image { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 32px; align-items: start; }
-.news-list .news-img { max-width: 420px; }
+.news-list .news-img { padding: 12px; }
 .news-img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: contain; background: #fff; border: 1px solid var(--line); border-radius: 10px; padding: 8px; }
 .latest-grid .news-item.has-image { display: block; }
 .latest-grid .news-img { margin-bottom: 14px; }
