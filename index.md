@@ -11,15 +11,6 @@ photos:
   - { image: "/assets/img/banner-3-pristimantis-colombia-2017.jpg", species: "Pristimantis buckleyi", place: "Colombia 2017", credit: "Kevin Mulder" }
 ---
 
-<section class="banner" aria-label="Fieldwork photos">
-  {% for p in page.photos %}
-  <figure style="animation-delay: {{ forloop.index0 | times: 6 }}s">
-    <img src="{{ p.image | relative_url }}" alt="{{ p.species }}">
-    <figcaption><em>{{ p.species }}</em> · {{ p.place }} · © {{ p.credit }}</figcaption>
-  </figure>
-  {% endfor %}
-</section>
-
 <section class="hero">
   <div class="hero-text">
     <p class="eyebrow">Amphibian genomics · Wildlife Health Ghent</p>
@@ -43,6 +34,29 @@ photos:
   <div class="latest-head"><h2>Latest news</h2><a href="{{ '/news/' | relative_url }}">All news →</a></div>
   <div class="latest-grid">{% for post in site.posts limit:3 %}{% include news-item.html short=true %}{% endfor %}</div>
 </section>
+
+<section class="banner" aria-label="Fieldwork photos">
+  <div class="banner-track">
+  {% for p in page.photos %}
+    <figure>
+      <img src="{{ p.image | relative_url }}" alt="{{ p.species }}">
+      <figcaption><em>{{ p.species }}</em> · {{ p.place }} · © {{ p.credit }}</figcaption>
+    </figure>
+  {% endfor %}
+  </div>
+</section>
+<script>
+(function () {
+  var track = document.querySelector('.banner-track');
+  if (!track) return;
+  var n = track.children.length, i = 0;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || n < 2) return;
+  setInterval(function () {
+    i = (i + 1) % n;
+    track.style.transform = 'translateX(' + (-100 * i) + '%)';
+  }, 10000);
+})();
+</script>
 
 <section class="contact-card">
   <div>
