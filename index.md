@@ -26,9 +26,9 @@ photos:
       <a href="https://www.researchgate.net/profile/Kevin_Mulder">ResearchGate ↗</a>
     </p>
     <div class="hero-welcome">
-    <p>I am an evolutionary biologist who uses genomics to understand how amphibians and reptiles respond to the pressures of the Anthropocene. My work covers both hosts and pathogens: from the genetic basis of resistance to chytrid fungi and the global spread of Bd and Bsal, to adaptation, conservation genomics and the evolutionary history of amphibians and reptiles. I also develop genomic methods for non-model species, large genomes and difficult samples, such as sequence capture of chytrid fungi directly from swabs and museum specimens.</p>
-    <p>I am currently an FWO senior postdoctoral fellow at Wildlife Health Ghent (Ghent University), and work with a broad network of collaborators across Europe, the Americas and Asia, as well as with conservation agencies and NGOs.</p>
-    <p><strong>Open to collaborations</strong> on chytrid fungi, amphibian adaptation and disease resistance, conservation genomics and genomic methods for difficult samples. Feel free to <a href="mailto:{{ site.email }}">get in touch</a>.</p>
+    <p>I am an evolutionary biologist who uses genomic tools to understand how amphibians and reptiles respond to the pressures of the Anthropocene. My work covers both hosts and pathogens: from the genetic basis of resistance to chytrid fungi, to local adaptation, conservation genomics and the evolutionary history of amphibians and reptiles. I also develop genomic methods for non-model species, large genomes and difficult samples.</p>
+    <p>I am currently an FWO senior postdoctoral fellow at Wildlife Health Ghent (Ghent University), and work with a broad network of collaborators across Europe, the Americas and Asia, as well as with both local and international conservation agencies and NGOs.</p>
+    <p>If you see any overlap with my research and want to collaborate, please feel free to <a href="mailto:{{ site.email }}">get in touch</a>. Anyone interested in genotyping chytrids using our Bd- and Bsal-specific sequence capture arrays is also very welcome to reach out.</p>
   </div>
   </div>
   {% if page.portrait and page.portrait != "" %}<img class="portrait" src="{{ page.portrait | relative_url }}" alt="Kevin Mulder">{% else %}<div class="portrait placeholder" aria-label="Portrait placeholder"><span>Portrait</span></div>{% endif %}
