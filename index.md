@@ -44,7 +44,7 @@ photos:
 <section class="contact-card">
   <div>
     <h2>Contact</h2>
-    <p>Wildlife Health Ghent,<br>Faculty of Veterinary Sciences, Ghent University<br>{{ site.address | join: ", " }}</p>
+    <p>Wildlife Health Ghent<br>Faculty of Veterinary Sciences, Ghent University<br>{{ site.address | join: ", " }}</p>
   </div>
   <a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a>
 </section>
