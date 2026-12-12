@@ -175,8 +175,11 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 .research-intro { font-size: 1.1rem; max-width: 52em; color: var(--muted); margin: 0 0 32px; }
 .theme-card p { margin: 0; font-size: .95rem; }
 
-/* Dec 12 tweaks: lower tagline and portrait on home, more space under links */
-.hero-text { padding-top: 24px; }
-.hero img.portrait, .hero .portrait { margin-top: 130px; }
+/* Dec 12 tweaks: home tagline across both columns, links under the portrait */
+.eyebrow-wide { font-size: 1rem; letter-spacing: .1em; white-space: nowrap; margin: 8px 0 20px; }
+.hero-side .hero-links { margin-top: 20px; }
+.hero-side .profile-links { margin-top: 12px; }
+.banner { margin-bottom: 56px; }
 .link-grid, .gallery { margin-bottom: 56px; }
-@media (max-width: 760px) { .hero-text { padding-top: 0; } .hero img.portrait, .hero .portrait { margin-top: 0; } }
+@media (max-width: 1020px) { .eyebrow-wide { white-space: normal; } }
+@media (max-width: 760px) { .eyebrow-wide { font-size: .85rem; } }

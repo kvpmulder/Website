@@ -12,11 +12,19 @@ photos:
   - { image: "/assets/img/banner-3-pristimantis-colombia-2017.jpg", species: "Pristimantis buckleyi", place: "Colombia 2017", credit: "Kevin Mulder" }
 ---
 
+<p class="eyebrow eyebrow-wide">Evolutionary genomics · Amphibians and reptiles · Adaptation · Conservation genomics</p>
 <section class="hero">
   <div class="hero-text">
-    <p class="eyebrow">Evolutionary genomics · Amphibians and reptiles · Adaptation · Conservation genomics</p>
     <h1>Dr. Kevin P. Mulder</h1>
     <p class="lead">Evolutionary biologist using genomics to study adaptation, disease and conservation in amphibians and reptiles.</p>
+    <div class="hero-welcome">
+    <p>I am an evolutionary biologist who uses genomic tools to understand how amphibians and reptiles respond to the pressures of the Anthropocene. My work covers both hosts and pathogens: from the genetic basis of resistance to chytrid fungi, to local adaptation, conservation genomics and the evolutionary history of amphibians and reptiles. I also develop genomic methods for non-model species, large genomes and difficult samples.</p>
+    <p>I am currently an FWO senior postdoctoral fellow at Wildlife Health Ghent (Ghent University), and work with a broad network of collaborators across Europe, the Americas and Asia, as well as with both local and international conservation agencies and NGOs.</p>
+    <p>If you see any overlap with my research and want to collaborate, please feel free to <a href="mailto:{{ site.email }}">get in touch</a>. Anyone interested in genotyping chytrids using our Bd- and Bsal-specific sequence capture arrays is also very welcome to reach out.</p>
+  </div>
+  </div>
+  <div class="hero-side">
+    {% if page.portrait and page.portrait != "" %}<img class="portrait" src="{{ page.portrait | relative_url }}" alt="Kevin Mulder">{% else %}<div class="portrait placeholder" aria-label="Portrait placeholder"><span>Portrait</span></div>{% endif %}
     <p class="hero-links">
       <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
       <a class="btn btn-ghost" href="mailto:{{ site.email }}">Get in touch</a>
@@ -25,13 +33,7 @@ photos:
       <a href="https://scholar.google.com/citations?user=3JbGKMQAAAAJ&hl=en">Google Scholar ↗</a>
       <a href="https://www.researchgate.net/profile/Kevin_Mulder">ResearchGate ↗</a>
     </p>
-    <div class="hero-welcome">
-    <p>I am an evolutionary biologist who uses genomic tools to understand how amphibians and reptiles respond to the pressures of the Anthropocene. My work covers both hosts and pathogens: from the genetic basis of resistance to chytrid fungi, to local adaptation, conservation genomics and the evolutionary history of amphibians and reptiles. I also develop genomic methods for non-model species, large genomes and difficult samples.</p>
-    <p>I am currently an FWO senior postdoctoral fellow at Wildlife Health Ghent (Ghent University), and work with a broad network of collaborators across Europe, the Americas and Asia, as well as with both local and international conservation agencies and NGOs.</p>
-    <p>If you see any overlap with my research and want to collaborate, please feel free to <a href="mailto:{{ site.email }}">get in touch</a>. Anyone interested in genotyping chytrids using our Bd- and Bsal-specific sequence capture arrays is also very welcome to reach out.</p>
   </div>
-  </div>
-  {% if page.portrait and page.portrait != "" %}<img class="portrait" src="{{ page.portrait | relative_url }}" alt="Kevin Mulder">{% else %}<div class="portrait placeholder" aria-label="Portrait placeholder"><span>Portrait</span></div>{% endif %}
 </section>
 
 <section class="latest">
