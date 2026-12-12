@@ -46,7 +46,10 @@ photos:
     <h2>Contact</h2>
     <p>Wildlife Health Ghent<br>Faculty of Veterinary Sciences, Ghent University<br>{{ site.address | join: ", " }}</p>
   </div>
-  <a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a>
+  <div class="contact-emails">
+    <a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <a class="btn" href="mailto:kevin.mulder@ugent.be">kevin.mulder@ugent.be</a>
+  </div>
 </section>
 
 <section class="banner" aria-label="Fieldwork photos">

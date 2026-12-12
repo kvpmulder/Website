@@ -188,3 +188,4 @@ main.wrap { padding-top: 32px; }
 .hero-side { margin-top: 28px; }
 .hero { margin-bottom: 80px; }
 @media (max-width: 760px) { main.wrap { padding-top: 20px; } .hero-side { margin-top: 0; } .hero { margin-bottom: 56px; } }
+.contact-emails { display: flex; flex-direction: column; gap: 12px; align-items: stretch; text-align: center; }
