@@ -14,7 +14,7 @@ photos:
 
 <section class="hero">
   <div class="hero-text">
-    <p class="eyebrow">Evolutionary genomics · Amphibians and reptiles</p>
+    <p class="eyebrow">Evolutionary genomics · Amphibians and reptiles · Adaptation · Conservation genomics</p>
     <h1>Dr. Kevin P. Mulder</h1>
     <p class="lead">Evolutionary biologist using genomics to study adaptation, disease and conservation in amphibians and reptiles.</p>
     <p class="hero-links">
@@ -42,7 +42,7 @@ photos:
 <section class="contact-card">
   <div>
     <h2>Contact</h2>
-    <p>{{ site.affiliation }}<br>{{ site.address | join: "<br>" }}</p>
+    <p>Wildlife Health Ghent,<br>Faculty of Veterinary Sciences, Ghent University<br>{{ site.address | join: ", " }}</p>
   </div>
   <a class="btn" href="mailto:{{ site.email }}">{{ site.email }}</a>
 </section>

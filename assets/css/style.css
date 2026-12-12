@@ -178,5 +178,5 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 /* Dec 12 tweaks: lower tagline and portrait on home, more space under links */
 .hero-text { padding-top: 24px; }
 .hero img.portrait, .hero .portrait { margin-top: 130px; }
-.link-grid { margin-bottom: 56px; }
+.link-grid, .gallery { margin-bottom: 56px; }
 @media (max-width: 760px) { .hero-text { padding-top: 0; } .hero img.portrait, .hero .portrait { margin-top: 0; } }
