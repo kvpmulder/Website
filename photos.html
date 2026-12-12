@@ -6,7 +6,7 @@ permalink: /photos/
 <section class="gallery">
   {% for p in site.data.photos %}
   <figure>
-    {% if p.image != "" %}<a href="{{ p.image | relative_url }}"><img src="{{ p.image | relative_url }}" alt="{{ p.species }}" loading="lazy"></a>{% else %}<div class="placeholder"><span>Photo</span></div>{% endif %}
+    {% if p.image != "" %}<a href="{{ p.image | relative_url }}"><img src="{{ p.image | replace: '/photos/', '/photos/small/' | relative_url }}" alt="{{ p.species }}" loading="lazy"></a>{% else %}<div class="placeholder"><span>Photo</span></div>{% endif %}
     {% if p.species %}<figcaption><em>{{ p.species }}</em>{% if p.place %} · {{ p.place }}{% endif %}{% if p.credit %}<br><small>© {{ p.credit }}</small>{% endif %}</figcaption>{% endif %}
   </figure>
   {% endfor %}

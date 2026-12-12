@@ -174,3 +174,9 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 .hero-welcome p:last-child { margin-bottom: 0; }
 .research-intro { font-size: 1.1rem; max-width: 52em; color: var(--muted); margin: 0 0 32px; }
 .theme-card p { margin: 0; font-size: .95rem; }
+
+/* Dec 12 tweaks: lower tagline and portrait on home, more space under links */
+.hero-text { padding-top: 24px; }
+.hero img.portrait, .hero .portrait { margin-top: 130px; }
+.link-grid { margin-bottom: 56px; }
+@media (max-width: 760px) { .hero-text { padding-top: 0; } .hero img.portrait, .hero .portrait { margin-top: 0; } }

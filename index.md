@@ -15,7 +15,7 @@ photos:
 <section class="hero">
   <div class="hero-text">
     <p class="eyebrow">Evolutionary genomics · Amphibians and reptiles</p>
-    <h1>Dr Kevin Patrick Mulder</h1>
+    <h1>Dr. Kevin P. Mulder</h1>
     <p class="lead">Evolutionary biologist using genomics to study adaptation, disease and conservation in amphibians and reptiles.</p>
     <p class="hero-links">
       <a class="btn" href="{{ '/publications/' | relative_url }}">Publications</a>
