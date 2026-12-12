@@ -176,7 +176,7 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 .theme-card p { margin: 0; font-size: .95rem; }
 
 /* Dec 12 tweaks: home tagline across both columns, links under the portrait */
-.eyebrow-wide { font-size: 1rem; letter-spacing: .1em; white-space: nowrap; margin: 28px 0 20px; }
+.eyebrow-wide { font-size: 1rem; letter-spacing: .1em; white-space: nowrap; margin: 8px 0 20px; }
 .hero-side .hero-links { margin-top: 36px; justify-content: center; }
 .hero-side .profile-links { margin-top: 14px; justify-content: center; }
 .banner { margin-bottom: 56px; }
