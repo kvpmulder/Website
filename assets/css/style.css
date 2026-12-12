@@ -184,7 +184,7 @@ img.portrait { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover
 @media (max-width: 1020px) { .eyebrow-wide { white-space: normal; } }
 @media (max-width: 760px) { .eyebrow-wide { font-size: .85rem; } }
 /* More room under the top bar on every page; portrait block and news lower on home */
-main { padding-top: 72px; }
+main.wrap { padding-top: 64px; }
 .hero-side { margin-top: 28px; }
 .hero { margin-bottom: 80px; }
-@media (max-width: 760px) { main { padding-top: 48px; } .hero-side { margin-top: 0; } .hero { margin-bottom: 56px; } }
+@media (max-width: 760px) { main.wrap { padding-top: 40px; } .hero-side { margin-top: 0; } .hero { margin-bottom: 56px; } }
